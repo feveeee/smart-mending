@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "smartmending",
+  "version": "${version}",
+  "name": "Smart Mending",
+  "description": "Shows, above each piece of uku's Armor HUD, how many XP bottles it needs to reach a sensible durability.",
+  "authors": ["Feve"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.feve.smartmending.SmartMendingClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
