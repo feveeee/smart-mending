@@ -1,17 +1,9 @@
 # Smart Mending (Fabric, Minecraft 1.21.11)
 
-Draws a small label above each slot of **uku's Armor HUD**:
-
 * piece with Mending    -> number of Bottles o' Enchanting needed to reach the target durability
 * piece without Mending -> red cross X
 
 Keys: J = toggle labels, K = cycle target durability (50 / 75 / 90 / 100 %).
-
-## Aligning with uku's Armor HUD
-Run the game once, then edit `config/smartmending.json`. `side`, `offsetX`, `widgetShown`,
-`offhandSlotBehavior` and `reversed` use the same names as uku's config: copy your values over.
-If labels are a few pixels off, use `nudgeX` / `nudgeY`. If they overlap uku's low-durability
-warning icon, raise `labelGap`. Only uku's `HOTBAR` anchor is supported.
 
 ## Build
 Copy the Gradle wrapper from the official Fabric example mod (or run `gradle wrapper`), then
